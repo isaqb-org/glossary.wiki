@@ -19,7 +19,8 @@ We will:
      \1-terms\D
 ...
      \2-translation-tables
-     \9-references
+     \8-references
+     \9-appendices (about iSAQB etc)
 
 ```
 
