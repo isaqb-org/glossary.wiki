@@ -2,7 +2,10 @@ Welcome to the glossary wiki!
 
 ## Requirements
 
-Decisions Nov 11th 2022 (Ben + Gernot)
+* create a complete PDF which we can upload to Leanpub
+* create a HTML version on isaqb-org.github.io
+
+## Decisions Nov 11th 2022 (Ben + Gernot)
 
 We will:
 * migrate to AsciiDoc (instead of Markdown)
@@ -24,5 +27,14 @@ We will:
 
 ```
 
+## Syntax 
 
-Step 
+### Special notes/comments to terms
+Instead of the `D>` within Markdown, we use AsciiDoc admonitions:
+
+```
+[NOTE] 
+(by Gernot): 
+```
+### Terms
+Terms are heading-level four (`####`)
